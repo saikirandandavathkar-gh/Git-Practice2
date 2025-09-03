@@ -1,3 +1,5 @@
 App in Master branch 
 
 App has cloud service
+
+App has login/logout feature 
