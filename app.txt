@@ -4,4 +4,5 @@ App has cloud service
 
 App has login/logout feature 
 
-App related to music branch
+App related to music and movies branch
+
